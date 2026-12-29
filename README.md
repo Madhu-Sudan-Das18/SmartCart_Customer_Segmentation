@@ -155,9 +155,9 @@ separately trained marketing model.
 
 ---
 
-  Programming language       Python
-  Dashboard                  Streamlit
-  Data manipulation          pandas
+  Programming language --- Python
+  Dashboard  -----  Streamlit
+  Data manipulation  -----   pandas
   Machine learning           scikit-learn
   Clustering                 K-Means
   Feature scaling            StandardScaler
@@ -191,20 +191,6 @@ SmartCart/
 The two Python files supplied for this README are named `app(2).py` and
 `backend(1).py`; rename them to `app.py` and `backend.py` (or adjust the
 import and run commands) when arranging the project as shown above.
-
-## Dataset Requirements
-
-The application expects a customer CSV with the columns used by the
-backend and prediction workflow. The source dataset should include:
-
-`MntWines` is included in the backend's list of columns to drop if
-present, but it is not included in the implemented `Total_Spending`
-calculation.
-
-The CSV must use column names compatible with the code. The application
-code does not include the dataset itself, so add your dataset separately
-and ensure you have permission to publish it before committing it to a
-public repository.
 
 ## Installation and Setup
 

@@ -149,21 +149,19 @@ visits, store purchases, catalog purchases, and household children.
 These are **rule-based recommendations**, not predictions from a
 separately trained marketing model.
 
-## Technology Stack
+## 🛠️ Technology Stack
 
-  Area                       Tools
-
----
-
-  Programming language --- Python
-  Dashboard  -----  Streamlit
-  Data manipulation  -----   pandas
-  Machine learning           scikit-learn
-  Clustering                 K-Means
-  Feature scaling            StandardScaler
-  Dimensionality reduction   PCA
-  Cluster evaluation         Inertia / Elbow method and Silhouette Score
-  Interactive charts         Plotly Express and Plotly Graph Objects
+| Area | Tools |
+|---|---|
+| Programming Language | Python |
+| Dashboard | Streamlit |
+| Data Manipulation | pandas |
+| Machine Learning | scikit-learn |
+| Clustering | K-Means |
+| Feature Scaling | StandardScaler |
+| Dimensionality Reduction | PCA |
+| Cluster Evaluation | Inertia / Elbow Method and Silhouette Score |
+| Interactive Charts | Plotly Express and Plotly Graph Objects |
 
 ## Project Structure
 
@@ -253,6 +251,8 @@ your browser.
    Customers CSV**.
 9. Expand the data pipeline section to inspect preprocessing and
    feature-engineering information.
+
+   
 
 ## Current Implementation Notes
 

@@ -170,6 +170,7 @@ A minimal layout for the files used by the application is:
 ```text
 SmartCart/
 │
+├──Images/images
 ├── app.py
 ├── backend.py
 ├── smartcart_customers.csv
